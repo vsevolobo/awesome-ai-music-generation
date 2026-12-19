@@ -144,6 +144,8 @@
 - **[Psycle模块化音乐创作工作室用户评价](https://sourceforge.net/projects/psycle/reviews/)**  
   免费开源音乐创作软件Psycle的用户评价与评分。
 
+- **[Name in Tune](https://nameintune.com/)**：将名字和共同回忆制作成个性化英文歌曲礼物，支持录音前审核歌词及MP3/WAV下载。
+
 ## 会议与活动
 
 - **[Neuton.AI活动](https://www.eventbrite.com/o/neutonai-63873737103)**  
